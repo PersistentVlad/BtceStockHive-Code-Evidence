@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{B40CB1E1-C9AB-4046-9A79-9BD4E82B0B47}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Bot_btc_usd</RootNamespace>
+    <AssemblyName>Bot_btc_usd</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>C:\Program Files %28x86%29\BtceStockHive\Bots\Bot_btc_usd\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>BtceStockHive.Bots.Program</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Forms\Bot_btc_usd.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\..\API\Api.Btce\API.Btce.csproj">
+      <Project>{266935B5-B5B2-462C-8308-20E2BD1360B5}</Project>
+      <Name>API.Btce</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\..\WS\WS.Controls\WS.Controls.csproj">
+      <Project>{E5D6315E-BBBA-4BD2-95E5-13D1B2D07442}</Project>
+      <Name>WS.Controls</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\..\WS\WS.Utils\WS.Utils.csproj">
+      <Project>{23028394-FB32-4E04-A7BE-C452C6A2F177}</Project>
+      <Name>WS.Utils</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\Btce\Btce.Extender\Btce.Extender.csproj">
+      <Project>{8FFD9185-2CCC-45D3-8A45-6FB901E629B6}</Project>
+      <Name>Btce.Extender</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\Forms\Forms.Extender\Forms.Extender.csproj">
+      <Project>{8C10BE5A-9C01-40D6-9E5F-3838B482B296}</Project>
+      <Name>Forms.Extender</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add new elements inside one of the targets below and uncomment them.
+       Other similar extension points exist in the project file.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
