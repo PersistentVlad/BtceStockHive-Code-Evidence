@@ -73,3 +73,8 @@ The corresponding PDB contains source paths for `Program.cs` and `Forms\\Bot_btc
 Detailed inventory, representative SHA-256 fingerprints, PDB-to-EXE correspondence examples, and evidentiary limitations are recorded in [BUILD-ARTIFACTS-VERIFICATION.md](BUILD-ARTIFACTS-VERIFICATION.md).
 
 As with the earlier archives, the digest authenticates only the exact archive copy reviewed. PE and ZIP timestamps and embedded source paths are technical metadata that can be modified; they strengthen consistency when considered together but do not independently prove authorship, original creation date, deployment, or profitability. No binary files from this archive were published.
+
+
+## Availability for private verification
+
+Original source and build archives are retained by the developer and can be made available for private technical verification upon reasonable request, subject to confidentiality and third-party licensing restrictions.
