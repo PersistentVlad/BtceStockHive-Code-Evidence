@@ -1,6 +1,6 @@
 # BtceStockHive — Code Evidence Repository
 
-A curated set of original source-code excerpts from **BtceStockHive**, a modular multi-process automated trading and market-data processing system developed between 2013 and 2018.
+A curated set of original source-code excerpts from **BtceStockHive**, a modular multi-process automated trading and market-data processing system (project period reported by the developer as 2013–2018).
 
 **Role:** Lead Developer / System Architect  
 **Technology:** C#, .NET Framework 4.0, Windows Forms, SQLite, SQL, exchange APIs  
@@ -46,7 +46,11 @@ flowchart TB
 
 Units collected ticker, public trades and order-book depth. Each Bot independently read its pair's SQLite database and ran its own trading logic. A separate desktop application supported debugging, human monitoring and emergency manual control; it was not a central trading orchestrator.
 
-## Source provenance\n\nThe evidence excerpts are mapped to the supplied source archives and original project paths in [SOURCE-PROVENANCE.md](SOURCE-PROVENANCE.md). This record distinguishes source material from the editorial evidence collection and states what is not independently verified.\n\n## Evidence index
+## Source provenance\n\nThe evidence excerpts are mapped to the supplied source archives and original project paths in [SOURCE-PROVENANCE.md](SOURCE-PROVENANCE.md). This record distinguishes source material from the editorial evidence collection and states what is not independently verified.\n\n## Source and original project artifact
+
+The source archive inventory, SHA-256 fingerprints, source-to-evidence mapping and limitations of historical date/authorship verification are documented in [SOURCE-PROVENANCE.md](SOURCE-PROVENANCE.md). One original Bot project metadata file is preserved under [original-artifacts/](original-artifacts/).
+
+## Evidence index
 
 | Evidence | Original source | Demonstrates |
 |---|---|---|
