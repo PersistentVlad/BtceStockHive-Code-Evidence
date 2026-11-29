@@ -78,8 +78,8 @@
     <None Include="app.config" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
-  <!-- To modify your build process, add new elements inside one of the targets below and uncomment them.
-       Other similar extension points exist in the project file.
+  <!-- To modify your build process, edit the .csproj file and uncomment the following targets.
+       Other similar extension points exist in Microsoft.Common.targets.
   <Target Name="BeforeBuild">
   </Target>
   <Target Name="AfterBuild">
