@@ -48,7 +48,7 @@ Units collected ticker, public trades and order-book depth. Each Bot independent
 
 ## Source provenance
 
-The evidence excerpts are mapped to the supplied source archives and original project paths in [SOURCE-PROVENANCE.md](SOURCE-PROVENANCE.md). This record distinguishes source material from the editorial evidence collection and states what is not independently verified. A separate [build-artifact and PDB verification report](BUILD-ARTIFACTS-VERIFICATION.md) documents the additional 2018 archive, executable/debug-symbol correspondence, representative hashes and verification limits.
+The evidence excerpts are mapped to the supplied source archives and original project paths in [SOURCE-PROVENANCE.md](SOURCE-PROVENANCE.md). This record distinguishes source material from the editorial evidence collection and states what is not independently verified. A separate [build-artifact and PDB verification report](BUILD-ARTIFACTS-VERIFICATION.md) documents the additional 2018 archive, executable/debug-symbol correspondence, representative hashes and verification limits. Original source and build archives are retained by the developer and can be made available for private technical verification upon reasonable request, subject to confidentiality and third-party licensing restrictions.
 
 ## Source and original project artifact
 
