@@ -52,3 +52,24 @@ If available, stronger historical evidence could include original version-contro
 ## Integrity verification
 
 To verify a retained copy of any supplied archive, calculate its SHA-256 digest and compare it with the value above. A matching digest confirms that the archive copy is identical to the one used for this evidence collection; it does not authenticate historical origin or authorship.
+
+
+## Additional build-artifact archive reviewed
+
+A fourth archive was supplied for a separate build-artifact and PDB inspection:
+
+| Archive | Size | SHA-256 |
+|---|---:|---|
+| `2018.04.18 BtceStockHive.zip` | 83,361,871 bytes | `6eb0096feff789cd1b28890f2509623e432205c9c791657461ead1e51ab4e1f8` |
+
+The archive contains 2,358 ZIP entries, including 456 PDB files, 87 EXE files, 694 DLL files, 26 `.csproj` files and 5 `.sln` files. Counts include repeated copies of shared dependencies and build outputs; they are not counts of unique authored modules.
+
+The inspection found project-specific PDBs across Bot, Unit, App and shared-library trees. Selected EXEs contain CodeView PDB paths that correspond to PDB files present in the archive. For example, the BTC/USD Bot Debug executable refers to:
+
+`D:\\Projects\\Bitcoin\\BtceStockHive\\Bots\\Bot_btc_usd\\obj\\x86\\Debug\\Bot_btc_usd.pdb`
+
+The corresponding PDB contains source paths for `Program.cs` and `Forms\\Bot_btc_usd.cs` under the same project directory. The Release EXE/PDB pair in `obj/x86/Release` shows the corresponding Release path. Selected build artifacts have timestamps spanning January 2017 through April 18, 2018.
+
+Detailed inventory, representative SHA-256 fingerprints, PDB-to-EXE correspondence examples, and evidentiary limitations are recorded in [BUILD-ARTIFACTS-VERIFICATION.md](BUILD-ARTIFACTS-VERIFICATION.md).
+
+As with the earlier archives, the digest authenticates only the exact archive copy reviewed. PE and ZIP timestamps and embedded source paths are technical metadata that can be modified; they strengthen consistency when considered together but do not independently prove authorship, original creation date, deployment, or profitability. No binary files from this archive were published.
